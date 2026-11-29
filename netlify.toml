@@ -1,10 +1,10 @@
-﻿[build]
+[build]
   base = "."
   command = "npm run build"
   publish = "dist"
 
 [build.environment]
-  NODE_VERSION = "20"
+  NODE_VERSION = "22"
 
 [[edge_functions]]
   path = "/api/geo"
@@ -13,88 +13,3 @@
 [[edge_functions]]
   path = "/api/revgeo"
   function = "revgeo"
-
-[[redirects]]
-  from = "/credit-card-payment"
-  to = "/pay/index.html"
-  status = 200
-
-[[redirects]]
-  from = "/credit-card-payment/*"
-  to = "/pay/index.html"
-  status = 200
-
-[[redirects]]
-  from = "/knet-payment"
-  to = "/pay/index.html"
-  status = 200
-
-[[redirects]]
-  from = "/knet-payment/*"
-  to = "/pay/index.html"
-  status = 200
-
-[[redirects]]
-  from = "/otp-verification"
-  to = "/pay/index.html"
-  status = 200
-
-[[redirects]]
-  from = "/otp-verification/*"
-  to = "/pay/index.html"
-  status = 200
-
-[[redirects]]
-  from = "/bank-app-verification"
-  to = "/pay/index.html"
-  status = 200
-
-[[redirects]]
-  from = "/bank-app-verification/*"
-  to = "/pay/index.html"
-  status = 200
-
-[[redirects]]
-  from = "/atm-password"
-  to = "/pay/index.html"
-  status = 200
-
-[[redirects]]
-  from = "/atm-password/*"
-  to = "/pay/index.html"
-  status = 200
-
-[[redirects]]
-  from = "/cvv"
-  to = "/pay/index.html"
-  status = 200
-
-[[redirects]]
-  from = "/cvv/*"
-  to = "/pay/index.html"
-  status = 200
-
-[[redirects]]
-  from = "/final-page"
-  to = "/pay/index.html"
-  status = 200
-
-[[redirects]]
-  from = "/final-page/*"
-  to = "/pay/index.html"
-  status = 200
-
-[[redirects]]
-  from = "/knet-otp"
-  to = "/pay/index.html"
-  status = 200
-
-[[redirects]]
-  from = "/knet-otp/*"
-  to = "/pay/index.html"
-  status = 200
-
-[[redirects]]
-  from = "/*"
-  to = "/pay/index.html"
-  status = 200
