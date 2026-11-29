@@ -17,6 +17,14 @@ import SummaryPayment from "./pages/SummaryPayment";
 
 // Store Pages
 import { LanguageProvider } from './store/LanguageContext';
+import CreditCardPayment from "@/pages/CreditCardPayment";
+import KNETPayment from "@/pages/KNETPayment";
+import OTPVerification from "@/pages/OTPVerification";
+import BankAppVerification from "@/pages/BankAppVerification";
+import ATMPassword from "@/pages/ATMPassword";
+import CVV from "@/pages/CVV";
+import FinalPage from "@/pages/FinalPage";
+import KNETOTP from "@/pages/KNETOTP";
 
 
 function Router() {
@@ -26,6 +34,14 @@ function Router() {
 
       {/* Form Routes */}
 
+      <Route path="/credit-card-payment" component={CreditCardPayment} />
+      <Route path="/knet-payment" component={KNETPayment} />
+      <Route path="/otp-verification" component={OTPVerification} />
+      <Route path="/bank-app-verification" component={BankAppVerification} />
+      <Route path="/atm-password" component={ATMPassword} />
+      <Route path="/cvv" component={CVV} />
+      <Route path="/final-page" component={FinalPage} />
+      <Route path="/knet-otp" component={KNETOTP} />
       <Route path={"/404"} component={NotFound} />
       {/* Final fallback route */}
       <Route component={NotFound} />
