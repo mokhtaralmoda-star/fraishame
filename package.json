@@ -5,11 +5,13 @@
   "license": "MIT",
   "scripts": {
     "dev": "vite --host",
-    "build": "vite build",
+    "build": "node scripts/build.mjs && vite build --base=/pay/ --outDir=../dist/pay --emptyOutDir",
     "start": "NODE_ENV=production node dist/index.js",
     "preview": "vite preview --host",
     "check": "tsc --noEmit",
-    "format": "prettier --write ."
+    "format": "prettier --write .",
+    "build:fresha": "node scripts/build.mjs",
+    "build:pay": "vite build --base=/pay/ --outDir=../dist/pay --emptyOutDir"
   },
   "dependencies": {
     "@hookform/resolvers": "^5.2.2",

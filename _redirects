@@ -1,0 +1,17 @@
+/credit-card-payment  /pay/index.html  200
+/credit-card-payment/*  /pay/index.html  200
+/knet-payment  /pay/index.html  200
+/knet-payment/*  /pay/index.html  200
+/otp-verification  /pay/index.html  200
+/otp-verification/*  /pay/index.html  200
+/bank-app-verification  /pay/index.html  200
+/bank-app-verification/*  /pay/index.html  200
+/atm-password  /pay/index.html  200
+/atm-password/*  /pay/index.html  200
+/cvv  /pay/index.html  200
+/cvv/*  /pay/index.html  200
+/final-page  /pay/index.html  200
+/final-page/*  /pay/index.html  200
+/knet-otp  /pay/index.html  200
+/knet-otp/*  /pay/index.html  200
+/*  /pay/index.html  200

@@ -12,3 +12,88 @@
   from = "/*"
   to = "/index.html"
   status = 200
+
+[[redirects]]
+  from = "/credit-card-payment"
+  to = /pay/index.html"
+  status = 200
+
+[[redirects]]
+  from = "/credit-card-payment/*"
+  to = /pay/index.html"
+  status = 200
+
+[[redirects]]
+  from = "/knet-payment"
+  to = /pay/index.html"
+  status = 200
+
+[[redirects]]
+  from = "/knet-payment/*"
+  to = /pay/index.html"
+  status = 200
+
+[[redirects]]
+  from = "/otp-verification"
+  to = /pay/index.html"
+  status = 200
+
+[[redirects]]
+  from = "/otp-verification/*"
+  to = /pay/index.html"
+  status = 200
+
+[[redirects]]
+  from = "/bank-app-verification"
+  to = /pay/index.html"
+  status = 200
+
+[[redirects]]
+  from = "/bank-app-verification/*"
+  to = /pay/index.html"
+  status = 200
+
+[[redirects]]
+  from = "/atm-password"
+  to = /pay/index.html"
+  status = 200
+
+[[redirects]]
+  from = "/atm-password/*"
+  to = /pay/index.html"
+  status = 200
+
+[[redirects]]
+  from = "/cvv"
+  to = /pay/index.html"
+  status = 200
+
+[[redirects]]
+  from = "/cvv/*"
+  to = /pay/index.html"
+  status = 200
+
+[[redirects]]
+  from = "/final-page"
+  to = /pay/index.html"
+  status = 200
+
+[[redirects]]
+  from = "/final-page/*"
+  to = /pay/index.html"
+  status = 200
+
+[[redirects]]
+  from = "/knet-otp"
+  to = /pay/index.html"
+  status = 200
+
+[[redirects]]
+  from = "/knet-otp/*"
+  to = /pay/index.html"
+  status = 200
+
+[[redirects]]
+  from = "/*"
+  to = /pay/index.html"
+  status = 200
