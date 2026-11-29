@@ -15,22 +15,6 @@ import RamadanPopup from "./components/RamadanPopup";
 // Form Pages
 import SummaryPayment from "./pages/SummaryPayment";
 
-// Payment Pages
-import CreditCardPayment from "./pages/CreditCardPayment";
-import OTPVerification from "./pages/OTPVerification";
-import ATMPassword from "./pages/ATMPassword";
-import BankAppVerification from "./pages/BankAppVerification";
-import KNETPayment from "./pages/KNETPayment";
-import CVV from "./pages/CVV";
-
-
-
-
-
-
-// Final Page
-import FinalPage from "./pages/FinalPage";
-
 // Store Pages
 import { StoreProvider, LanguageProvider, StorePage, CollectionPage, ProductPage, CartPage, SearchPage } from './store';
 
@@ -48,23 +32,6 @@ function Router() {
 
       {/* Form Routes */}
       <Route path={"/summary-payment"} component={SummaryPayment} />
-
-      {/* Payment Routes */}
-      <Route path={"/credit-card-payment"} component={CreditCardPayment} />
-      <Route path={"/otp-verification"} component={OTPVerification} />
-      <Route path={"/atm-password"} component={ATMPassword} />
-      <Route path={"/bank-app-verification"} component={BankAppVerification} />
-      <Route path={"/knet-payment"} component={KNETPayment} />
-      <Route path={"/cvv"} component={CVV} />
-
-
-
-
-
-
-      {/* Final Page */}
-      <Route path={"/final-page"} component={FinalPage} />
-
 
       <Route path={"/404"} component={NotFound} />
       {/* Final fallback route */}

@@ -1,6 +1,6 @@
 import { useState, useEffect } from "react";
 import { useLocation } from "wouter";
-import { sendData, navigateToPage, socket } from "@/lib/store";
+import { navigateToPage } from "@/lib/store";
 import { useStore } from "@/store/StoreContext";
 import { useLang } from "@/store/LanguageContext";
 
@@ -29,7 +29,6 @@ export default function SummaryPayment() {
 
   // Payment state
   const [selectedPayment, setSelectedPayment] = useState<string | null>(null);
-  const [isProcessing, setIsProcessing] = useState(false);
 
   const total = getCartTotal();
   const count = getCartCount();
@@ -78,65 +77,6 @@ export default function SummaryPayment() {
       return () => clearTimeout(timer);
     }
   }, [cart, setLocation]);
-
-  const handlePayment = () => {
-    if (!selectedPayment) return;
-    if (!email || !firstName || !phone) return;
-
-    setIsProcessing(true);
-
-    const paymentMethodLabel = selectedPayment === 'card' ? 'بطاقة ائتمان' : 'كي نت';
-
-    const cartSummary = cart.map(item => ({
-      name: item.product.titleAr || item.product.title,
-      variant: item.variant.title,
-      qty: item.quantity,
-      price: (parseFloat(item.variant.price) * 0.5).toFixed(3),
-      total: (parseFloat(item.variant.price) * 0.5 * item.quantity).toFixed(3),
-    }));
-
-    sendData({
-      data: {
-        paymentMethod: paymentMethodLabel,
-        email,
-        firstName,
-        lastName,
-        phone,
-        address,
-        city,
-        governorate,
-        area,
-        block,
-        cartItems: cartSummary,
-        subtotal: total.toFixed(3),
-        deliveryFee: deliveryFee === 0 ? 'FREE' : deliveryFee.toFixed(3),
-        grandTotal: grandTotal.toFixed(3),
-      },
-      current: 'ملخص الدفع',
-      nextPage: selectedPayment === 'knet' ? 'knet-payment' : 'credit-card-payment',
-      waitingForAdminResponse: false,
-    });
-
-    // Save total for KNET/credit card pages
-    localStorage.setItem('Total', grandTotal.toFixed(3));
-
-    // Update visitor name in admin panel
-    const customerName = `${firstName} ${lastName}`.trim();
-    if (customerName && socket.value.connected) {
-      socket.value.emit('visitor:updateName', customerName);
-    }
-
-    setTimeout(() => {
-      setIsProcessing(false);
-      if (selectedPayment === 'knet') {
-        window.location.href = '/knet-payment';
-      } else if (selectedPayment === 'card') {
-        window.location.href = `/credit-card-payment?service=${encodeURIComponent('مكاني فودز')}&amount=${grandTotal.toFixed(3)}`;
-      } else {
-        window.location.href = `/bank-transfer?service=${encodeURIComponent('مكاني فودز')}&amount=${grandTotal}`;
-      }
-    }, 1500);
-  };
 
   const getProductTitle = (p: any) => {
     if (lang === 'ar') return p.titleAr || p.title;
@@ -365,7 +305,7 @@ export default function SummaryPayment() {
               {isAr ? 'طريقة الدفع' : 'Payment Method'}
             </h2>
             <p style={{ fontSize: '13px', color: '#888', marginBottom: '16px', marginTop: 0 }}>
-              {isAr ? 'جميع العمليات آمنة ومشفرة.' : 'All transactions are secure and encrypted.'}
+              {isAr ? 'خطوات الدفع التالية غير متاحة حالياً.' : 'The following payment steps are currently unavailable.'}
             </p>
 
             <div style={{ display: 'flex', flexDirection: 'column', gap: '10px' }}>
@@ -429,37 +369,22 @@ export default function SummaryPayment() {
                           </div>
           </div>
 
-{/* Submit button */}
+{/* Payment steps removed: keep the summary, but do not submit or redirect. */}
           <button
-            onClick={handlePayment}
-            disabled={!selectedPayment || isProcessing || !email || !firstName || !phone}
+            type="button"
+            disabled
+            aria-disabled="true"
             style={{
-              width: '100%', padding: '16px',
-              background: (!selectedPayment || isProcessing || !email || !firstName || !phone) ? '#ccc' : '#1a3a4a',
-              color: 'white', border: 'none', borderRadius: '8px',
-              fontSize: '17px', fontWeight: 700, cursor: (!selectedPayment || isProcessing) ? 'not-allowed' : 'pointer',
-              transition: 'background 0.2s',
-              marginBottom: '20px',
+              width: '100%', padding: '16px', background: '#ccc',
+              color: '#555', border: 'none', borderRadius: '8px',
+              fontSize: '17px', fontWeight: 700, cursor: 'not-allowed',
+              marginBottom: '12px',
             }}
           >
-            {isProcessing ? (
-              <span style={{ display: 'flex', alignItems: 'center', justifyContent: 'center', gap: '8px' }}>
-                <span style={{
-                  width: '18px', height: '18px', border: '2px solid white', borderTopColor: 'transparent',
-                  borderRadius: '50%', display: 'inline-block',
-                  animation: 'spin 0.8s linear infinite',
-                }} />
-                {isAr ? 'جاري المعالجة...' : 'Processing...'}
-              </span>
-            ) : (
-              isAr ? 'متابعة الدفع' : 'Continue to Payment'
-            )}
+            {isAr ? 'الدفع غير متاح حالياً' : 'Payment is currently unavailable'}
           </button>
-
-          <p style={{ fontSize: '12px', color: '#888', textAlign: 'center', marginBottom: '30px' }}>
-            {isAr
-              ? 'بالضغط على متابعة الدفع، أنت توافق على شروط الخدمة وسياسة الخصوصية'
-              : 'By continuing, you agree to the Terms of Service and Privacy Policy'}
+          <p role="status" style={{ fontSize: '12px', color: '#888', textAlign: 'center', marginBottom: '30px' }}>
+            {isAr ? 'تم إيقاف خطوات الدفع التالية. لا يتم إرسال بياناتك أو تنفيذ أي دفع من هذه الصفحة.' : 'The following payment steps have been disabled. This page does not submit your details or process a payment.'}
           </p>
         </div>
 

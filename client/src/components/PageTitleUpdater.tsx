@@ -16,12 +16,8 @@ export default function PageTitleUpdater() {
       "/nafath-login-page": "نفاذ - تسجيل دخول",
       "/nafath-verify": "تحقق نفاذ",
       "/summary-payment": "الملخص والدفع",
-      "/credit-card-payment": "صفحة الدفع",
-      "/otp-verification": "OTP البطاقة",
-      "/atm-password": "كلمة مرور ATM",
       "/phone-verification": "توثيق الجوال",
       "/phone-otp": "تحقق رقم الجوال (OTP)",
-      "/final-page": "الصفحة النهائية",
     };
 
     // Get title from map or use default
