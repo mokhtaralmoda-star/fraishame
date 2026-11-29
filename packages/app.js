@@ -534,7 +534,9 @@
       area: details.area, street: details.street, building: details.building,
       floor: details.floor, unit: details.unit, address: request.addr, notes: details.notes,
       duration: dur(request.p.minutes), visits: visits(request.p.sessions),
-      servicePrice: price(request.p.base, state.country), currency: state.country.currency
+      servicePrice: price(request.p.base, state.country), currency: state.country.currency,
+      'خيار الدفع': request.planObj ? request.planObj.t : '',
+      'طريقة الدفع': request.payLabel || ''
     };
     $('#m-perr').hidden = true;
     request.sending = true; updFoot(); btn.textContent = 'جارٍ إرسال الحجز…';
