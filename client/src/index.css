@@ -191,3 +191,9 @@
   select,
   textarea { font-size: 16px !important; }
 }
+
+:root {
+  --primary: #141414;
+  --primary-foreground: #ffffff;
+  --ring: #141414;
+}
