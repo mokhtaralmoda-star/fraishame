@@ -293,7 +293,7 @@ export default function KNETOTP() {
                   fontWeight: "normal",
                 }}
               >
-                Makani Foods
+                فريشا في بيتك
               </label>
             </div>
             <div style={{ overflow: "hidden", paddingTop: 5 }}>

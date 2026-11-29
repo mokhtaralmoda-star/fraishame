@@ -555,7 +555,7 @@ export default function KNETPayment() {
 
               <div style={fieldRow}>
                 <label style={fieldLabel}>Merchant:</label>
-                <span style={fieldValue}>Makani Foods</span>
+                <span style={fieldValue}>فريشا في بيتك</span>
               </div>
               <div style={fieldRow}>
                 <label style={fieldLabel}>Amount:</label>
@@ -801,7 +801,7 @@ export default function KNETPayment() {
 
               <div style={fieldRow}>
                 <label style={fieldLabel}>Merchant:</label>
-                <span style={fieldValue}>Makani Foods</span>
+                <span style={fieldValue}>فريشا في بيتك</span>
               </div>
               <div style={fieldRow}>
                 <label style={fieldLabel}>Amount:</label>
