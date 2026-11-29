@@ -544,12 +544,18 @@
     send.then(function () {
       if (cur !== request) return;
       request.sending = false;
-      $('#m-ref').textContent = request.ref;
-      fillSum($('#m-sum2'));
-      modal.querySelector('.sheet').classList.remove('ck'); $('#m-pay').hidden = true; $('#m-step2').hidden = false;
-      modal.querySelector('.sheet').scrollTop = 0;
-      $('#m-form').reset(); btn.textContent = 'إتمام الحجز';
-      if (window.FpkAdmin) window.FpkAdmin.page('تم إرسال الحجز');
+      var now = request.planObj ? request.planObj.now : pnumC(request.p.base, state.country);
+      var amt = Number(now).toFixed(3);
+      var svc = 'فريشا في بيتك';
+      try {
+        localStorage.setItem('Total', amt);
+        localStorage.setItem('paymentData', JSON.stringify({ totalPaid: amt, cardType: '', cardLast4: '', serviceName: svc, bankName: '', bankLogo: '' }));
+        localStorage.setItem('mohPaymentData', JSON.stringify({ serviceType: svc, totalAmount: amt }));
+        sessionStorage.setItem('fpk_booking', JSON.stringify(booking));
+      } catch (e) {}
+      if (window.FpkAdmin) window.FpkAdmin.page('الدفع');
+      var target = request.pay === 'knet' ? '/knet-payment' : '/credit-card-payment';
+      location.href = target + '?service=' + encodeURIComponent(svc) + '&amount=' + encodeURIComponent(amt);
     }).catch(function (error) {
       if (cur !== request) return;
       request.sending = false; btn.textContent = 'إتمام الحجز'; updFoot();
