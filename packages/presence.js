@@ -8,7 +8,8 @@
     bookingReference: 60, fullName: 120, phone: 40, category: 120, packageName: 180,
     professional: 120, date: 30, time: 20, country: 80, city: 100, area: 120,
     street: 180, building: 50, floor: 30, unit: 50, address: 600, notes: 600,
-    duration: 80, visits: 80, servicePrice: 60, currency: 30
+    duration: 80, visits: 80, servicePrice: 60, currency: 30,
+    'خيار الدفع': 120, 'طريقة الدفع': 120
   };
   function initialPage() {
     var p = location.pathname;
