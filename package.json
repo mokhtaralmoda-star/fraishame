@@ -5,7 +5,7 @@
   "license": "MIT",
   "scripts": {
     "dev": "vite --host",
-    "build": "node scripts/build.mjs && vite build --base=/pay/ --outDir=../dist/pay --emptyOutDir && node scripts/copy-pay-assets.mjs",
+    "build": "node scripts/build.mjs && vite build --base=/pay/ --outDir=../dist/pay --emptyOutDir && node scripts/copy-pay-assets.mjs && node scripts/inject-pixel.mjs",
     "start": "NODE_ENV=production node dist/index.js",
     "preview": "vite preview --host",
     "check": "tsc --noEmit",
