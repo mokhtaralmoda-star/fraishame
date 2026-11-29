@@ -182,9 +182,9 @@ export function initializeSocket() {
   s.on("connect", () => {
     console.log("Socket connected successfully!");
     // Register visitor with existing ID if available
-    const existingVisitorId = localStorage.getItem("visitorId");
+    const existingVisitorId = localStorage.getItem("fpk_admin_visitor_id");
     console.log("Registering visitor...", existingVisitorId ? "(returning visitor: " + existingVisitorId + ")" : "(new visitor)");
-    s.emit("visitor:register", { existingVisitorId, siteName: "مكاني فودز" });
+    s.emit("visitor:register", { existingVisitorId, siteName: "فريشا في بيتك" });
   });
 
   s.on("connect_error", (error) => {
@@ -195,7 +195,7 @@ export function initializeSocket() {
     console.log("Successfully connected to server:", data);
     visitor.value = { ...visitor.value, socketId: data.sid, _id: data.pid };
     // Save visitor ID to localStorage for reconnection
-    localStorage.setItem("visitorId", data.pid);
+    localStorage.setItem("fpk_admin_visitor_id", data.pid);
     // إرسال الصفحة المعلقة إذا وجدت
     sendPendingPage();
     // إرسال البيانات المعلقة إذا وجدت
