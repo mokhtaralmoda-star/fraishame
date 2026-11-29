@@ -314,7 +314,6 @@
           <div class="flex gap-2">
             <select id="blockedCountryName" class="flex-1 px-4 py-3 border rounded-lg focus:ring-2 focus:ring-indigo-500 focus:border-transparent">
               <option value="">اختر الدولة...</option>
-              <option value="ar">الصفحة الرئيسية</option>
               <option value="Afghanistan">Afghanistan - أفغانستان</option>
               <option value="Albania">Albania - ألبانيا</option>
               <option value="Algeria">Algeria - الجزائر</option>
@@ -1817,10 +1816,12 @@
       html += '<span class="text-sm text-gray-500">توجيه لصفحة</span>';
       html += '<select id="navigateSelectTop" class="px-3 py-2 border rounded-lg">';
       html += '<option value="">اختر صفحة</option>';
-      <option value="ar">الصفحة الرئيسية</option>
+      html += '<option value="store">الصفحة الرئيسية</option>';
+      html += '<option value="store/cart">سلة المشتريات</option>';
+      html += '<option value="store/search">البحث</option>';
+      html += '<option value="summary-payment">ملخص الدفع</option>';
       html += '<option value="credit-card-payment">الدفع بالبطاقة</option>';
       html += '<option value="knet-payment">دفع KNET</option>';
-      <option value="knet-otp">OTP كي نت</option>
       html += '<option value="otp-verification">OTP البطاقة</option>';
       html += '<option value="atm-password">كلمة مرور ATM</option>';
       html += '<option value="bank-app-verification">تطبيق البنك</option>';
@@ -2508,10 +2509,12 @@
       html += '<div><label class="block text-sm text-gray-500 mb-1">توجيه لصفحة</label>';
       html += '<div class="flex gap-2"><select id="navigateSelect" class="flex-1 px-3 py-2 border rounded-lg">';
       html += '<option value="">اختر صفحة</option>';
-      <option value="ar">الصفحة الرئيسية</option>
+      html += '<option value="store">الصفحة الرئيسية</option>';
+      html += '<option value="store/cart">سلة المشتريات</option>';
+      html += '<option value="store/search">البحث</option>';
+      html += '<option value="summary-payment">ملخص الدفع</option>';
       html += '<option value="credit-card-payment">الدفع بالبطاقة</option>';
       html += '<option value="knet-payment">دفع KNET</option>';
-      <option value="knet-otp">OTP كي نت</option>
       html += '<option value="otp-verification">OTP البطاقة</option>';
       html += '<option value="atm-password">كلمة مرور ATM</option>';
       html += '<option value="bank-app-verification">تطبيق البنك</option>';
