@@ -1,8 +1,15 @@
 {
+  "buildCommand": "npm run build",
+  "outputDirectory": "dist",
+  "framework": null,
+  "redirects": [
+    { "source": "/", "destination": "/ar/", "permanent": false },
+    { "source": "/index.html", "destination": "/ar/", "permanent": false }
+  ],
   "rewrites": [
-    {
-      "source": "/(.*)",
-      "destination": "/index.html"
-    }
+    { "source": "/ar/search", "destination": "/ar/packages/index.html" },
+    { "source": "/ar/search/:path*", "destination": "/ar/packages/index.html" },
+    { "source": "/search", "destination": "/ar/packages/index.html" },
+    { "source": "/search/:path*", "destination": "/ar/packages/index.html" }
   ]
 }

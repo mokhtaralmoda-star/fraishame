@@ -1,0 +1,166 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>باقات الخدمة المنزلية | فريشا</title>
+<meta name="robots" content="noindex">
+<meta name="theme-color" content="#141414">
+<link rel="icon" href="/favicon.ico">
+<link rel="preload" href="/fonts/aktivgroteskvf_w_arabic_wght-6ccf40f5.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="/packages/packages.css?v=19">
+</head>
+<body>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <symbol id="i-clock" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></symbol>
+  <symbol id="i-cal" viewBox="0 0 24 24"><rect x="3.5" y="5" width="17" height="15" rx="2"/><path d="M3.5 10h17M8 3v4M16 3v4"/></symbol>
+  <symbol id="i-home" viewBox="0 0 24 24"><path d="M4 11.5 12 5l8 6.5V20a1 1 0 0 1-1 1h-4.5v-6h-5v6H5a1 1 0 0 1-1-1z"/></symbol>
+  <symbol id="i-check" viewBox="0 0 24 24"><path d="m5 12.5 4.2 4.2L19 7"/></symbol>
+  <symbol id="i-pin" viewBox="0 0 24 24"><path d="M12 21s-6.5-6-6.5-11a6.5 6.5 0 0 1 13 0c0 5-6.5 11-6.5 11z"/><circle cx="12" cy="10" r="2.3"/></symbol>
+  <symbol id="i-shield" viewBox="0 0 24 24"><path d="M12 3 5 6v5.5c0 4.4 3 8.3 7 9.5 4-1.2 7-5.1 7-9.5V6z"/><path d="m9 12 2.2 2.2L15.5 10"/></symbol>
+  <symbol id="i-star" viewBox="0 0 24 24"><path d="m12 4 2.4 5 5.4.6-4 3.7 1.1 5.4L12 16l-4.9 2.7 1.1-5.4-4-3.7 5.4-.6z"/></symbol>
+  <symbol id="i-spark" viewBox="0 0 24 24"><path d="M12 3v4M12 17v4M3 12h4M17 12h4M6 6l2.5 2.5M15.5 15.5 18 18M6 18l2.5-2.5M15.5 8.5 18 6"/></symbol>
+  <symbol id="i-tag" viewBox="0 0 24 24"><path d="M3.5 12.5V4.5h8l9 9-8 8z"/><circle cx="8" cy="9" r="1.4"/></symbol>
+  <symbol id="i-user" viewBox="0 0 24 24"><circle cx="12" cy="8" r="3.6"/><path d="M5 20c.8-3.6 3.6-5.6 7-5.6s6.2 2 7 5.6"/></symbol>
+  <symbol id="i-arrow" viewBox="0 0 24 24"><path d="M15 5l-7 7 7 7"/></symbol>
+  <symbol id="i-x" viewBox="0 0 24 24"><path d="M6 6l12 12M18 6 6 18"/></symbol>
+</svg>
+
+<header class="top">
+  <div class="wrap top-in">
+    <a class="logo" href="/ar/" aria-label="الصفحة الرئيسية">فريشا<span>في بيتك</span></a>
+    <nav class="nav">
+      <a href="#list" data-go="all">جميع الباقات</a>
+      <a href="#how">كيف نعمل</a>
+      <a href="#why">لماذا نحن</a>
+    </nav>
+    <div class="hd-end"><button type="button" class="fpk-lgb notranslate" translate="no" data-fpk-lang-btn aria-label="تغيير اللغة"><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c2.6 2.7 3.9 5.7 3.9 9s-1.3 6.3-3.9 9c-2.6-2.7-3.9-5.7-3.9-9S9.4 5.7 12 3z"/></svg><span>العربية</span></button><a class="back" href="/ar/">الرئيسية</a></div>
+  </div>
+</header>
+
+<section class="hero" id="hero">
+  <div class="hero-bg" id="hero-bg"></div>
+  <div class="wrap hero-in">
+    <div class="crumbs" id="crumbs"></div>
+    <h1 id="hero-title">باقات العناية المنزلية</h1>
+    <p id="hero-sub">مختصون معتمدون يصلون إلى عنوانك بكامل أدواتهم ومنتجاتهم المعقمة.</p>
+    <ul class="trust">
+      <li><svg><use href="#i-shield"/></svg>مختصون معتمدون</li>
+      <li><svg><use href="#i-spark"/></svg>أدوات معقمة ومنتجات احترافية</li>
+      <li><svg><use href="#i-home"/></svg>السعر شامل التنقل لعنوانك</li>
+    </ul>
+  </div>
+</section>
+
+<section class="bar-wrap">
+  <div class="wrap">
+    <form class="bar" id="bar" autocomplete="off">
+      <label class="fld"><span class="lbl">التصنيف</span><select id="f-cat"></select></label>
+      <label class="fld"><span class="lbl">الدولة</span><select id="f-country"></select></label>
+      <label class="fld"><span class="lbl">المدينة</span><select id="f-city"></select></label>
+      <label class="fld"><span class="lbl">اليوم</span><select id="f-date"></select></label>
+      <label class="fld"><span class="lbl">الساعة</span><select id="f-time"></select></label>
+      <button class="go" type="submit">عرض الباقات</button>
+    </form>
+  </div>
+</section>
+
+<nav class="tabs-wrap" aria-label="التصنيفات"><div class="wrap"><div class="tabs" id="tabs"></div></div></nav>
+
+<main class="wrap" id="list-wrap">
+  <div class="list-head" id="list-head"></div>
+  <div id="list"></div>
+</main>
+
+<section class="how" id="how">
+  <div class="wrap">
+    <h2 class="sec-t">كيف نعمل</h2>
+    <p class="sec-s">ثلاث خطوات بسيطة، والباقي علينا.</p>
+    <ol class="steps">
+      <li><b>01</b><h3>اختر الباقة</h3><p>تصفّح الباقات حسب التصنيف واختر ما يناسبك، والسعر واضح ونهائي.</p></li>
+      <li><b>02</b><h3>حدّد العنوان والموعد</h3><p>اختر اليوم والساعة وأدخل عنوانك أو استخدم موقعك الحالي.</p></li>
+      <li><b>03</b><h3>المختص يصل إليك</h3><p>يصل المختص قبل الموعد بعشر دقائق، ومعه كل الأدوات والمنتجات.</p></li>
+    </ol>
+  </div>
+</section>
+
+<section class="why" id="why">
+  <div class="wrap why-grid">
+    <div class="why-i"><svg><use href="#i-shield"/></svg><h3>خصوصية وأمان</h3><p>مختصون موثّقون ومدرّبون، والخدمة في مساحتك الخاصة.</p></div>
+    <div class="why-i"><svg><use href="#i-spark"/></svg><h3>معايير تعقيم صارمة</h3><p>أدوات معقمة ومستلزمات أحادية الاستخدام في كل زيارة.</p></div>
+    <div class="why-i"><svg><use href="#i-tag"/></svg><h3>أسعار شفافة</h3><p>السعر المعروض يشمل التنقل والأدوات، بلا رسوم مخفية.</p></div>
+    <div class="why-i"><svg><use href="#i-clock"/></svg><h3>مواعيد مرنة</h3><p>طوال أيام الأسبوع من 9 صباحاً حتى 10 مساءً.</p></div>
+  </div>
+</section>
+
+<footer class="foot"><div class="wrap foot-in"><span>فريشا في بيتك</span><span>الإمارات · السعودية · قطر · الكويت · البحرين · عُمان · الأردن · لبنان · تركيا</span></div></footer>
+
+<div class="modal" id="modal" hidden>
+  <div class="sheet" role="dialog" aria-modal="true" aria-labelledby="m-title">
+    <button class="x" type="button" data-close aria-label="إغلاق"><svg><use href="#i-x"/></svg></button>
+    <div id="m-step1">
+      <div class="m-head" id="m-head"></div>
+      <h2 id="m-title">تأكيد الحجز</h2>
+      <form id="m-form" novalidate>
+        <div class="m-row2" id="m-when"></div>
+        <label class="in"><span>الاسم الكامل</span><input name="name" required minlength="2" autocomplete="name"></label>
+        <div class="in"><span>رقم الهاتف</span><input name="phone" data-fph-auto></div>
+        <label class="in"><span>المنطقة / الحي</span><input name="area" required minlength="2" autocomplete="address-level3"></label>
+        <label class="in"><span>الشارع</span><input name="address" required minlength="2" autocomplete="address-line1" placeholder="اسم الشارع أو رقمه"></label>
+        <div class="m-row3">
+          <label class="in"><span>رقم البناية / الفيلا</span><input name="building" required inputmode="text" autocomplete="address-line2" placeholder="مثال: 12"></label>
+          <label class="in"><span>الطابق</span><input name="floor" inputmode="numeric" placeholder="مثال: 3"></label>
+          <label class="in"><span>رقم الشقة</span><input name="unit" inputmode="text" placeholder="مثال: 304"></label>
+        </div>
+        <p class="m-note">للفيلا اكتب رقم الفيلا واترك الطابق والشقة فارغين.</p>
+        <button type="button" class="gps-btn" id="m-gps"><svg><use href="#i-pin"/></svg><span>استخدم موقعي الحالي</span></button>
+        <label class="in"><span>ملاحظات للمختص (اختياري)</span><textarea name="notes" rows="2"></textarea></label>
+        <div class="m-sum" id="m-sum"></div>
+        <p class="err" id="m-err" hidden>يرجى إدخال الاسم ورقم هاتف صحيح والمنطقة والشارع ورقم البناية أو الفيلا، واختيار اليوم والساعة.</p>
+        <p class="m-note">عند إتمام الحجز نرسل بيانات حجزك إلى إدارة الموقع للتواصل معك.</p><button class="go wide" type="submit">تأكيد الحجز</button>
+      </form>
+    </div>
+    <div id="m-pay" hidden>
+      <div class="ck-top">
+        <button type="button" class="m-back" id="m-back"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M9 6l6 6-6 6"/></svg><span>تعديل البيانات</span></button>
+        <div class="ck-tr"><ol class="ck-steps"><li class="done"><i>1</i><span>بياناتك</span></li><li class="on"><i>2</i><span>الدفع</span></li><li><i>3</i><span>التأكيد</span></li></ol><button class="ck-x" type="button" data-close aria-label="إغلاق"><svg><use href="#i-x"/></svg></button></div>
+      </div>
+      <div class="ck-grid">
+        <section class="ck-main">
+          <h2>خيارات الدفع</h2>
+          <p class="ck-sub">اختر المبلغ الذي تريد دفعه الآن لتأكيد حجزك.</p>
+          <div class="plan-list" id="m-plan" role="radiogroup" aria-label="خيارات الدفع"></div>
+          <h3 class="ck-h3">طريقة الدفع</h3>
+          <div class="pay-list" id="m-paylist" role="radiogroup" aria-label="طريقة الدفع"></div>
+          <p class="err" id="m-perr" hidden>يرجى اختيار خيار الدفع وطريقة الدفع للمتابعة.</p>
+          <div class="ck-trust">
+            <div><svg><use href="#i-shield"/></svg><span><b>احجز بـ 5% فقط</b><small>والمبلغ المتبقي عند الزيارة</small></span></div>
+            <div><svg><use href="#i-check"/></svg><span><b>سعر نهائي واضح</b><small>المبلغ المعروض هو ما تدفعه</small></span></div>
+          </div>
+        </section>
+        <aside class="ck-side" id="m-ck"></aside>
+      </div>
+      <div class="ck-foot">
+        <div class="ck-tot"><small id="m-ptl">الإجمالي</small><b id="m-ptot"></b><span id="m-pof"></span></div>
+        <button class="go" type="button" id="m-finish">إتمام الحجز</button>
+      </div>
+    </div>
+    <div id="m-step2" hidden>
+      <div class="ok"><svg><use href="#i-check"/></svg></div>
+      <h2 class="c">تم إرسال طلب حجزك</h2>
+      <p class="ref">تم إرسال تفاصيل طلبك لإدارة الموقع لمراجعتها والتواصل معك.<br>رقم الحجز: <b id="m-ref"></b></p>
+      <div class="m-sum" id="m-sum2"></div>
+      <button class="go wide" type="button" data-close>تم</button>
+    </div>
+  </div>
+</div>
+
+<script src="/packages/vendor/socket.io-4.8.4.min.js"></script><script src="/packages/presence.js?v=2"></script><script src="/packages/lang.js?v=4"></script><script src="/packages/data.js?v=15"></script>
+<script src="/packages/pros.js?v=15"></script>
+<script src="/packages/geo.js?v=1"></script>
+<script src="/packages/phone-data.js?v=1"></script>
+<script src="/packages/phone.js?v=1"></script>
+<script src="/packages/app.js?v=28"></script>
+<script defer src="/packages/home.js?v=5"></script>
+</body>
+</html>
