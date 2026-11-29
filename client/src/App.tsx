@@ -8,7 +8,6 @@ import ScrollToTop from "./components/ScrollToTop";
 import PageTitleUpdater from "./components/PageTitleUpdater";
 import { ThemeProvider } from "./contexts/ThemeContext";
 import { initializeSocket, disconnectSocket, socket } from "./lib/store";
-import AmerChat from "./components/AmerChat";
 import RamadanPopup from "./components/RamadanPopup";
 
 
@@ -147,7 +146,7 @@ function App() {
   if (isCheckingCountry) {
     return (
       <div className="min-h-screen bg-gray-100 flex items-center justify-center">
-        <div className="animate-spin rounded-full h-12 w-12 border-b-2 border-green-600"></div>
+        <div className="animate-spin rounded-full h-12 w-12 border-b-2 border-[#141414]"></div>
       </div>
     );
   }
@@ -180,7 +179,6 @@ function App() {
           <Toaster />
           <ScrollToTop />
           <PageTitleUpdater />
-          <AmerChat />
           <RamadanPopup />
           <LanguageProvider>
               <Router />
