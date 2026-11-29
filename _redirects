@@ -1,3 +1,9 @@
+/            /ar/   302!
+/index.html  /ar/   302!
+/ar/search    /ar/packages/index.html  200
+/ar/search/*  /ar/packages/index.html  200
+/search       /ar/packages/index.html  200
+/search/*     /ar/packages/index.html  200
 /credit-card-payment  /pay/index.html  200
 /credit-card-payment/*  /pay/index.html  200
 /knet-payment  /pay/index.html  200

@@ -23,15 +23,8 @@ function Router() {
   return (
     <Switch>
       {/* Main Pages */}
-      <Route path={"/"} component={StorePage} />
-      <Route path={"/store"} component={StorePage} />
-      <Route path={"/store/collection/:handle"} component={CollectionPage} />
-      <Route path={"/store/product/:handle"} component={ProductPage} />
-      <Route path={"/store/cart"} component={CartPage} />
-      <Route path={"/store/search"} component={SearchPage} />
 
       {/* Form Routes */}
-      <Route path={"/summary-payment"} component={SummaryPayment} />
 
       <Route path={"/404"} component={NotFound} />
       {/* Final fallback route */}
@@ -174,9 +167,7 @@ function App() {
           <AmerChat />
           <RamadanPopup />
           <LanguageProvider>
-            <StoreProvider>
               <Router />
-            </StoreProvider>
           </LanguageProvider>
         </TooltipProvider>
       </ThemeProvider>
