@@ -16,7 +16,7 @@ import RamadanPopup from "./components/RamadanPopup";
 import SummaryPayment from "./pages/SummaryPayment";
 
 // Store Pages
-import { StoreProvider, LanguageProvider, StorePage, CollectionPage, ProductPage, CartPage, SearchPage } from './store';
+import { LanguageProvider } from './store/LanguageContext';
 
 
 function Router() {

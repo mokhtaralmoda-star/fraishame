@@ -1,0 +1,1061 @@
+{
+  "version": "1.0",
+  "schema": "https://entitymap.org/spec/v1.0",
+  "profile": "core",
+  "verificationStatus": "self-declared",
+  "publisher": {
+    "name": "Fresha",
+    "url": "https://www.fresha.com",
+    "sameAs": [
+      "https://www.crunchbase.com/organization/fresha"
+    ]
+  },
+  "generated": "2026-11-16T09:24:06Z",
+  "entities": [
+    {
+      "entityId": "fresha",
+      "@type": "Organization",
+      "name": "Fresha",
+      "alternateName": [
+        "Fresha.com",
+        "Shedul",
+        "Fresha.com SV Ltd"
+      ],
+      "description": "Fresha is a global beauty and wellness marketplace and booking platform. Consumers use the Fresha marketplace and app to discover, book and pay for salons, barbers, spas, medspas and wellness professionals in 120+ countries, and those businesses run on Fresha for business, which includes Fresha Payments. Fresha was formerly known as Shedul.",
+      "sameAs": "https://www.crunchbase.com/organization/fresha",
+      "maturityStatus": "established",
+      "audienceType": "general",
+      "relations": [
+        {
+          "predicate": "OFFERS",
+          "targetId": "fresha-marketplace",
+          "targetName": "Fresha marketplace"
+        },
+        {
+          "predicate": "OFFERS",
+          "targetId": "fresha-for-business",
+          "targetName": "Fresha for business"
+        },
+        {
+          "predicate": "OFFERS",
+          "targetId": "fresha-payments",
+          "targetName": "Fresha Payments"
+        },
+        {
+          "predicate": "OFFERS",
+          "targetId": "fresha-app",
+          "targetName": "Fresha app"
+        },
+        {
+          "predicate": "OFFERS",
+          "targetId": "fresha-for-business-app",
+          "targetName": "Fresha for business app"
+        }
+      ],
+      "hasChunks": [
+        {
+          "chunkId": "fresha-home",
+          "text": "Discover top-rated salons, barbers, medspas, wellness studios and beauty experts trusted by millions worldwide",
+          "sourceUrl": "https://www.fresha.com/",
+          "pageTitle": "Fresha - Instantly book salons and spas nearby",
+          "publisher": "Fresha",
+          "retrieved": "2026-11-16T09:24:06Z",
+          "relevanceScore": 0.9,
+          "contentType": "definition",
+          "audienceType": "general"
+        },
+        {
+          "chunkId": "fresha-positioning-software",
+          "text": "Most loved and the top-rated booking software for salons, spas, and other beauty and wellness businesses",
+          "sourceUrl": "https://www.fresha.com/for-business",
+          "pageTitle": "Fresha | Top Salon Software | Salon Management Software | Best Salon Booking Software | Spa Software | Salon Scheduling Software | Top 10 salon software  | Top 10 barber software",
+          "publisher": "Fresha",
+          "retrieved": "2026-11-16T09:24:06Z",
+          "relevanceScore": 0.8,
+          "contentType": "definition",
+          "audienceType": "business"
+        },
+        {
+          "chunkId": "fresha-scale-statistics",
+          "text": "Book local selfcare services. Find the best salons and spa in your area. 1 billion+ appointments booked on Fresha. 130,000+ partner businesses. 450,000+ stylists and professionals. 120+ countries using Fresha.",
+          "sourceUrl": "https://www.fresha.com/",
+          "pageTitle": "Fresha - Instantly book salons and spas nearby",
+          "publisher": "Fresha",
+          "retrieved": "2026-11-16T09:24:06Z",
+          "relevanceScore": 0.85,
+          "contentType": "statistic",
+          "audienceType": "general"
+        },
+        {
+          "chunkId": "fresha-careers-global",
+          "text": "We're reshaping an industry. But this is just the beginning. Join us and make your mark on a global scale.",
+          "sourceUrl": "https://www.fresha.com/careers",
+          "pageTitle": "Fresha | Work with us - Careers in Fresha",
+          "publisher": "Fresha",
+          "retrieved": "2026-11-16T09:24:06Z",
+          "relevanceScore": 0.5,
+          "contentType": "evidence",
+          "audienceType": "general"
+        },
+        {
+          "chunkId": "fresha-careers-values",
+          "text": "Our people embody our values: empathy, imagination, creativity and commitment.",
+          "sourceUrl": "https://www.fresha.com/careers",
+          "pageTitle": "Fresha | Work with us - Careers in Fresha",
+          "publisher": "Fresha",
+          "retrieved": "2026-11-16T09:24:06Z",
+          "relevanceScore": 0.5,
+          "contentType": "evidence",
+          "audienceType": "general"
+        }
+      ]
+    },
+    {
+      "entityId": "fresha-marketplace",
+      "@type": "Platform",
+      "name": "Fresha marketplace",
+      "alternateName": [
+        "Fresha Marketplace",
+        "Fresha booking",
+        "Fresha app for customers"
+      ],
+      "description": "The Fresha marketplace is Fresha's consumer website and app where clients discover, book and pay for salons, barbers, medspas, wellness studios and beauty professionals nearby. Businesses listed on it are promoted across search, mobile apps and local discovery, and pay a one time new client fee only when a brand new client books through it.",
+      "sameAs": "https://en.wikipedia.org/wiki/Online_marketplace",
+      "maturityStatus": "established",
+      "audienceType": "general",
+      "relations": [
+        {
+          "predicate": "PRODUCED_BY",
+          "targetId": "fresha",
+          "targetName": "Fresha"
+        },
+        {
+          "predicate": "DESCRIBED_BY",
+          "targetId": "marketplace-new-client-fee",
+          "targetName": "Marketplace new client fee"
+        },
+        {
+          "predicate": "OFFERS",
+          "targetId": "hair-salons",
+          "targetName": "Hair salons"
+        },
+        {
+          "predicate": "OFFERS",
+          "targetId": "massage",
+          "targetName": "Massage"
+        },
+        {
+          "predicate": "OFFERS",
+          "targetId": "nail-salons",
+          "targetName": "Nail salons"
+        },
+        {
+          "predicate": "OFFERS",
+          "targetId": "barbershops",
+          "targetName": "Barbershops"
+        },
+        {
+          "predicate": "ENABLES",
+          "targetName": "Online booking",
+          "targetUri": "https://en.wikipedia.org/wiki/Online_booking",
+          "targetDescription": "Clients self-book appointments 24/7 without calling the business"
+        }
+      ],
+      "hasChunks": [
+        {
+          "chunkId": "fresha-marketplace-consumer",
+          "text": "Book local selfcare services. Discover top-rated salons, barbers, medspas, wellness studios and beauty experts trusted by millions worldwide.",
+          "sourceUrl": "https://www.fresha.com/",
+          "pageTitle": "Fresha - Instantly book salons and spas nearby",
+          "publisher": "Fresha",
+          "retrieved": "2026-11-16T09:24:06Z",
+          "relevanceScore": 0.9,
+          "contentType": "definition",
+          "audienceType": "general"
+        },
+        {
+          "chunkId": "fresha-marketplace-discovery",
+          "text": "Fresha promotes your business across search, mobile apps, and local discovery—then matches you with clients based on intent, availability, and preferences. Reviews, images, pricing transparency, and instant booking all help convert browsers into booked appointments.",
+          "sourceUrl": "https://www.fresha.com/for-business/features/marketplace",
+          "pageTitle": "Attract New Clients with Fresha Marketplace",
+          "publisher": "Fresha",
+          "retrieved": "2026-11-16T09:24:06Z",
+          "relevanceScore": 0.85,
+          "contentType": "evidence",
+          "audienceType": "business"
+        },
+        {
+          "chunkId": "fresha-marketplace-reach",
+          "text": "Get discovered by millions of clients actively searching for selfcare services",
+          "sourceUrl": "https://www.fresha.com/for-business/features/marketplace",
+          "pageTitle": "Attract New Clients with Fresha Marketplace",
+          "publisher": "Fresha",
+          "retrieved": "2026-11-16T09:24:06Z",
+          "relevanceScore": 0.6,
+          "contentType": "statistic",
+          "audienceType": "business"
+        },
+        {
+          "chunkId": "fresha-marketplace-eligibility",
+          "text": "Your business is automatically eligible to appear once your Fresha profile is complete and online booking is enabled. There's no upfront cost to list your business.",
+          "sourceUrl": "https://www.fresha.com/for-business/features/marketplace",
+          "pageTitle": "Attract New Clients with Fresha Marketplace",
+          "publisher": "Fresha",
+          "retrieved": "2026-11-16T09:24:06Z",
+          "relevanceScore": 0.8,
+          "contentType": "process",
+          "audienceType": "business"
+        }
+      ]
+    },
+    {
+      "entityId": "marketplace-new-client-fee",
+      "@type": "ProprietaryTerm",
+      "name": "Marketplace new client fee",
+      "alternateName": [
+        "New client fee",
+        "Marketplace commission",
+        "Marketplace fee",
+        "Fresha fees"
+      ],
+      "description": "A one-time fee Fresha charges a business for each brand new client who discovers and books through the Fresha marketplace. Businesses never incur this fee for returning customers.",
+      "sameAs": "https://en.wikipedia.org/wiki/Commission_(remuneration)",
+      "maturityStatus": "established",
+      "audienceType": "business",
+      "relations": [
+        {
+          "predicate": "PART_OF",
+          "targetId": "fresha-marketplace",
+          "targetName": "Fresha marketplace"
+        },
+        {
+          "predicate": "RELATES_TO",
+          "targetId": "fresha-subscription-plans",
+          "targetName": "Fresha subscription plans"
+        }
+      ],
+      "hasChunks": [
+        {
+          "chunkId": "new-client-fee-pricing",
+          "text": "However, if you attract new clients through the Fresha Marketplace, there's a one-time fee for each new client who discovers your business via the marketplace. Once these clients return, you won't incur any additional fees.",
+          "sourceUrl": "https://www.fresha.com/pricing",
+          "pageTitle": "Fresha | Salon Software and Booking System | Pricing",
+          "publisher": "Fresha",
+          "retrieved": "2026-11-16T09:24:06Z",
+          "relevanceScore": 0.9,
+          "contentType": "definition",
+          "audienceType": "business"
+        },
+        {
+          "chunkId": "new-client-fee-definition",
+          "text": "A new client is someone who has never booked with your business before on Fresha. Returning clients who rebook with you are not charged Marketplace commission.",
+          "sourceUrl": "https://www.fresha.com/for-business/features/marketplace",
+          "pageTitle": "Attract New Clients with Fresha Marketplace",
+          "publisher": "Fresha",
+          "retrieved": "2026-11-16T09:24:06Z",
+          "relevanceScore": 0.95,
+          "contentType": "definition",
+          "audienceType": "business"
+        },
+        {
+          "chunkId": "new-client-fee-returning",
+          "text": "Once a client books with you, they're yours. You can rebook them, build loyalty, sell packages or memberships, and market to them just like any other client—without paying Marketplace commission again.",
+          "sourceUrl": "https://www.fresha.com/for-business/features/marketplace",
+          "pageTitle": "Attract New Clients with Fresha Marketplace",
+          "publisher": "Fresha",
+          "retrieved": "2026-11-16T09:24:06Z",
+          "relevanceScore": 0.8,
+          "contentType": "evidence",
+          "audienceType": "business"
+        }
+      ]
+    },
+    {
+      "entityId": "fresha-for-business",
+      "@type": "SoftwareProduct",
+      "name": "Fresha for business",
+      "alternateName": [
+        "Fresha for Business",
+        "Fresha Partner",
+        "Fresha salon software",
+        "Shedul"
+      ],
+      "description": "Fresha's software for beauty and wellness businesses, covering online booking, scheduling, point of sale, payments, marketing and team management. It is sold as a monthly subscription with no long-term contract.",
+      "sameAs": "https://en.wikipedia.org/wiki/Appointment_scheduling_software",
+      "maturityStatus": "established",
+      "audienceType": "business",
+      "relations": [
+        {
+          "predicate": "PRODUCED_BY",
+          "targetId": "fresha",
+          "targetName": "Fresha"
+        },
+        {
+          "predicate": "INCLUDES",
+          "targetId": "fresha-calendar",
+          "targetName": "Fresha Calendar"
+        },
+        {
+          "predicate": "INCLUDES",
+          "targetId": "fresha-point-of-sale",
+          "targetName": "Fresha Point of Sale"
+        },
+        {
+          "predicate": "INCLUDES",
+          "targetId": "fresha-capital",
+          "targetName": "Fresha Capital"
+        },
+        {
+          "predicate": "INCLUDES",
+          "targetId": "ai-concierge",
+          "targetName": "AI Concierge"
+        },
+        {
+          "predicate": "INCLUDES",
+          "targetId": "fresha-connect",
+          "targetName": "Fresha Connect"
+        },
+        {
+          "predicate": "INCLUDES",
+          "targetId": "online-reputation",
+          "targetName": "Online Reputation"
+        },
+        {
+          "predicate": "DESCRIBED_BY",
+          "targetId": "fresha-subscription-plans",
+          "targetName": "Fresha subscription plans"
+        },
+        {
+          "predicate": "SUITED_FOR",
+          "targetName": "Beauty and wellness businesses",
+          "targetUri": "https://en.wikipedia.org/wiki/Beauty_salon",
+          "targetDescription": "Salons, barbers, spas, medspas, nail and lash studios, and wellness practitioners",
+          "confidence": "declared"
+        }
+      ],
+      "hasChunks": [
+        {
+          "chunkId": "fresha-for-business-features",
+          "text": "Businesses choose us because of our powerful, easy-to-use features, including online booking, payment processing, marketing tools, and team management. Our automation simplifies daily tasks, saves time, and enhances efficiency, so you can focus on what matters most.",
+          "sourceUrl": "https://www.fresha.com/for-business",
+          "pageTitle": "Fresha | Top Salon Software | Salon Management Software | Best Salon Booking Software | Spa Software | Salon Scheduling Software | Top 10 salon software  | Top 10 barber software",
+          "publisher": "Fresha",
+          "retrieved": "2026-11-16T09:24:06Z",
+          "relevanceScore": 0.9,
+          "contentType": "definition",
+          "audienceType": "business"
+        },
+        {
+          "chunkId": "fresha-for-business-platform-modules",
+          "text": "One platform, everything you need. Scheduling: Manage your appointments and bookings with ease. Point of sale: Make every checkout fast, flexible, and effortless. Payments: Take secure payments effortlessly, online and in-store. Online bookings: Fill your calendar with 24/7 seamless online booking.",
+          "sourceUrl": "https://www.fresha.com/for-business/features",
+          "pageTitle": "Salon Software Features | Booking, POS & Payments | Fresha",
+          "publisher": "Fresha",
+          "retrieved": "2026-11-16T09:24:06Z",
+          "relevanceScore": 0.85,
+          "contentType": "evidence",
+          "audienceType": "business"
+        },
+        {
+          "chunkId": "fresha-for-business-subscription",
+          "text": "No, there's no minimum commitment or long-term contract. We offer a flexible monthly subscription model that you can cancel at any time. Plus, businesses with teams can take advantage of a 7-day free trial—no credit card required—to explore the system and see if it's the right fit.",
+          "sourceUrl": "https://www.fresha.com/pricing",
+          "pageTitle": "Fresha | Salon Software and Booking System | Pricing",
+          "publisher": "Fresha",
+          "retrieved": "2026-11-16T09:24:06Z",
+          "relevanceScore": 0.8,
+          "contentType": "faq",
+          "audienceType": "business"
+        },
+        {
+          "chunkId": "fresha-for-business-comparison",
+          "text": "Fresha is global, while Treatwell is mainly Europe (UK, Italy, France, Germany, Spain, Netherlands). Fresha prioritizes simplicity and onboarding speed, while Mindbody leans into enterprise-level depth.",
+          "sourceUrl": "https://www.fresha.com/for-business/salon/best-salon-software",
+          "pageTitle": "Best Salon Software 2026: The Ultimate Comparison Guide",
+          "publisher": "Fresha",
+          "retrieved": "2026-11-16T09:24:06Z",
+          "relevanceScore": 0.7,
+          "contentType": "comparison",
+          "audienceType": "business"
+        }
+      ]
+    },
+    {
+      "entityId": "fresha-payments",
+      "@type": "SoftwareProduct",
+      "name": "Fresha Payments",
+      "alternateName": [
+        "Fresha card payments",
+        "Fresha payment processing"
+      ],
+      "description": "Fresha's integrated payment processing for in-store, online and mobile payments, including deposits, stored cards, recurring billing and payouts.",
+      "sameAs": "https://en.wikipedia.org/wiki/Payment_processor",
+      "maturityStatus": "established",
+      "audienceType": "business",
+      "relations": [
+        {
+          "predicate": "PART_OF",
+          "targetId": "fresha-for-business",
+          "targetName": "Fresha for business"
+        },
+        {
+          "predicate": "INCLUDES",
+          "targetId": "fresha-card-terminal",
+          "targetName": "Fresha card terminal"
+        },
+        {
+          "predicate": "ENABLES",
+          "targetId": "fresha-capital",
+          "targetName": "Fresha Capital"
+        },
+        {
+          "predicate": "PREVENTS",
+          "targetName": "No-shows",
+          "targetDescription": "Missed appointments that are not cancelled in advance"
+        }
+      ],
+      "hasChunks": [
+        {
+          "chunkId": "fresha-payments-overview",
+          "text": "Fresha Payments is an all-in-one payment solution that lets you accept in-store, online, and mobile payments directly through the Fresha platform. From card terminals to contactless and self-checkout, it's designed to help beauty, wellness, and service businesses streamline payments and get paid faster.",
+          "sourceUrl": "https://www.fresha.com/for-business/features/payments",
+          "pageTitle": "Fresha | Best Card Terminals for Small Businesses | Fresha Payments",
+          "publisher": "Fresha",
+          "retrieved": "2026-11-16T09:24:06Z",
+          "relevanceScore": 0.95,
+          "contentType": "definition",
+          "audienceType": "business"
+        },
+        {
+          "chunkId": "fresha-payments-payouts",
+          "text": "Fresha Payments helps reduce no-shows, improve cash flow, and save time on admin. With features like deposits, stored cards, recurring billing, and instant payouts to team members, you can focus more on your clients and less on chasing payments.",
+          "sourceUrl": "https://www.fresha.com/for-business/features/payments",
+          "pageTitle": "Fresha | Best Card Terminals for Small Businesses | Fresha Payments",
+          "publisher": "Fresha",
+          "retrieved": "2026-11-16T09:24:06Z",
+          "relevanceScore": 0.85,
+          "contentType": "evidence",
+          "audienceType": "business"
+        },
+        {
+          "chunkId": "fresha-payments-payout-tracking",
+          "text": "Clients can pay online or in person, depending on your setup. Payments are processed securely through Fresha, with automatic tracking of bookings, payouts, and commissions—no manual admin required.",
+          "sourceUrl": "https://www.fresha.com/for-business/features/marketplace",
+          "pageTitle": "Attract New Clients with Fresha Marketplace",
+          "publisher": "Fresha",
+          "retrieved": "2026-11-16T09:24:06Z",
+          "relevanceScore": 0.7,
+          "contentType": "process",
+          "audienceType": "business"
+        },
+        {
+          "chunkId": "fresha-payments-security",
+          "text": "Fresha uses bank-level security and PCI DSS compliance to protect your business and client data. All transactions are encrypted, and we never store full card details.",
+          "sourceUrl": "https://www.fresha.com/for-business/features/payments",
+          "pageTitle": "Fresha | Best Card Terminals for Small Businesses | Fresha Payments",
+          "publisher": "Fresha",
+          "retrieved": "2026-11-16T09:24:06Z",
+          "relevanceScore": 0.75,
+          "contentType": "evidence",
+          "audienceType": "business"
+        }
+      ]
+    },
+    {
+      "entityId": "fresha-subscription-plans",
+      "@type": "Service",
+      "name": "Fresha subscription plans",
+      "alternateName": [
+        "Fresha pricing",
+        "Independent plan",
+        "Team plan",
+        "Enterprise plan"
+      ],
+      "canonicalLabel": "software subscription pricing",
+      "description": "Fresha for Business is sold as monthly subscription plans. Independent is a single calendar column for one professional, Team is priced per bookable team member, and Enterprise offers custom rates for businesses with over 20 team members. Plans include a 7-day trial, no minimum commitment and no long-term contract; payment processing, marketing messages and some add-ons are billed on usage.",
+      "maturityStatus": "established",
+      "audienceType": "general",
+      "relations": [
+        {
+          "predicate": "DESCRIBED_BY",
+          "targetName": "Marketplace new client fee",
+          "targetId": "marketplace-new-client-fee"
+        },
+        {
+          "predicate": "RELATES_TO",
+          "targetName": "Fresha Payments",
+          "targetId": "fresha-payments"
+        }
+      ],
+      "hasChunks": [
+        {
+          "chunkId": "fresha-subscription-plans-1",
+          "text": "Single calendar column. 100 free messages. 50 free marketing emails. $19.95 per month. $14.95 per team member monthly. Multiple calendar columns.",
+          "sourceUrl": "https://www.fresha.com/pricing",
+          "pageTitle": "Fresha | Salon Software and Booking System | Pricing",
+          "publisher": "Fresha",
+          "retrieved": "2026-11-16T09:24:06Z",
+          "relevanceScore": 0.95,
+          "contentType": "statistic",
+          "audienceType": "general"
+        },
+        {
+          "chunkId": "fresha-subscription-plans-2",
+          "text": "Enterprise: Custom rates. Enterprise solutions available for high-volume businesses with over 20 team members.",
+          "sourceUrl": "https://www.fresha.com/pricing",
+          "pageTitle": "Fresha | Salon Software and Booking System | Pricing",
+          "publisher": "Fresha",
+          "retrieved": "2026-11-16T09:24:06Z",
+          "relevanceScore": 0.8,
+          "contentType": "definition",
+          "audienceType": "general"
+        },
+        {
+          "chunkId": "fresha-subscription-plans-3",
+          "text": "Are there any hidden costs? We don't charge any hidden costs. Is there a minimum commitment or contract? No, there's no minimum commitment or long-term contract.",
+          "sourceUrl": "https://www.fresha.com/pricing",
+          "pageTitle": "Fresha | Salon Software and Booking System | Pricing",
+          "publisher": "Fresha",
+          "retrieved": "2026-11-16T09:24:06Z",
+          "relevanceScore": 0.85,
+          "contentType": "evidence",
+          "audienceType": "general"
+        },
+        {
+          "chunkId": "fresha-subscription-plans-4",
+          "text": "Direct booking links. One simple link covering everything your clients can book or buy online. Free. Facebook bookings. Free. Instagram bookings. Free. Businesses with teams can take advantage of a 7-day free trial—no credit card required—to explore the system and see if it's the right fit.",
+          "sourceUrl": "https://www.fresha.com/pricing",
+          "pageTitle": "Fresha | Salon Software and Booking System | Pricing",
+          "publisher": "Fresha",
+          "retrieved": "2026-11-16T09:24:06Z",
+          "relevanceScore": 0.75,
+          "contentType": "evidence",
+          "audienceType": "general"
+        }
+      ]
+    },
+    {
+      "entityId": "fresha-card-terminal",
+      "@type": "PhysicalProduct",
+      "name": "Fresha card terminal",
+      "alternateName": [
+        "Fresha terminal",
+        "Fresha POS terminal"
+      ],
+      "canonicalLabel": "card payment terminal",
+      "description": "The Fresha card terminal is the in-person payment device sold with Fresha Payments. It accepts contactless, Apple Pay and Google Pay as standard, connects over lifetime free 4G, and is fully integrated with the Fresha for Business app so checkout and the calendar stay in sync.",
+      "sameAs": "https://en.wikipedia.org/wiki/Payment_terminal",
+      "maturityStatus": "established",
+      "audienceType": "general",
+      "relations": [
+        {
+          "predicate": "DEPENDS_ON",
+          "targetId": "fresha-payments",
+          "targetName": "Fresha Payments"
+        }
+      ],
+      "hasChunks": [
+        {
+          "chunkId": "fresha-card-terminal-1",
+          "text": "Our sleek card terminals let you take payments quickly and securely. Always stay connected with lifetime free 4G. Compare our range of card terminals with Contactless, Apple & Google Pay as standard. Fully integrated with Fresha Partner app for beauty & wellness businesses.",
+          "sourceUrl": "https://www.fresha.com/for-business/features/payments",
+          "pageTitle": "Fresha | Best Card Terminals for Small Businesses | Fresha Payments",
+          "publisher": "Fresha",
+          "retrieved": "2026-11-16T09:24:06Z",
+          "relevanceScore": 0.9,
+          "contentType": "definition",
+          "audienceType": "general"
+        },
+        {
+          "chunkId": "fresha-card-terminal-2",
+          "text": "Terminal devices: From $139 per device.",
+          "sourceUrl": "https://www.fresha.com/pricing",
+          "pageTitle": "Fresha | Salon Software and Booking System | Pricing",
+          "publisher": "Fresha",
+          "retrieved": "2026-11-16T09:24:06Z",
+          "relevanceScore": 0.7,
+          "contentType": "statistic",
+          "audienceType": "general"
+        }
+      ]
+    },
+    {
+      "entityId": "fresha-capital",
+      "@type": "Service",
+      "name": "Fresha Capital",
+      "alternateName": [
+        "Fresha business loans",
+        "Fresha funding"
+      ],
+      "canonicalLabel": "revenue-based business financing",
+      "description": "Fresha Capital is business funding offered inside the Fresha workspace to eligible salons and spas. Eligibility is based on a business's payment processing history with Fresha Payments, there is no interest or late fees, and repayment is taken automatically as a small percentage of daily sales so slower days mean smaller repayments.",
+      "sameAs": "https://en.wikipedia.org/wiki/Revenue-based_financing",
+      "maturityStatus": "established",
+      "audienceType": "general",
+      "relations": [
+        {
+          "predicate": "DEPENDS_ON",
+          "targetName": "Fresha Payments",
+          "targetId": "fresha-payments"
+        }
+      ],
+      "hasChunks": [
+        {
+          "chunkId": "fresha-capital-1",
+          "text": "Flexible funding to grow your business. Your personalized business funding now lives inside your Fresha workspace. No interest or late fees. Eligibility is tailored to your business.",
+          "sourceUrl": "https://www.fresha.com/for-business/features/capital",
+          "pageTitle": "Business Loans for Salons & Spas | Fresha Capital",
+          "publisher": "Fresha",
+          "retrieved": "2026-11-16T09:24:06Z",
+          "relevanceScore": 0.95,
+          "contentType": "definition",
+          "audienceType": "general"
+        },
+        {
+          "chunkId": "fresha-capital-2",
+          "text": "Repay automatically through a small percentage of your daily sales, so slower days mean smaller repayments. Your eligibility is based on your payment processing history with Fresha Payments.",
+          "sourceUrl": "https://www.fresha.com/for-business/features/capital",
+          "pageTitle": "Business Loans for Salons & Spas | Fresha Capital",
+          "publisher": "Fresha",
+          "retrieved": "2026-11-16T09:24:06Z",
+          "relevanceScore": 0.9,
+          "contentType": "procedure",
+          "audienceType": "general"
+        }
+      ]
+    },
+    {
+      "entityId": "ai-concierge",
+      "@type": "SoftwareProduct",
+      "name": "AI Concierge",
+      "alternateName": [
+        "Fresha AI Concierge",
+        "Fresha AI receptionist"
+      ],
+      "canonicalLabel": "AI phone receptionist",
+      "description": "AI Concierge is the AI-powered phone receptionist built into Fresha for Business. It answers calls and messages, books appointments and helps clients 24/7, picking up in under two seconds and handling multiple calls at once. It is an optional add-on priced per location per month.",
+      "sameAs": "https://en.wikipedia.org/wiki/Virtual_assistant",
+      "maturityStatus": "established",
+      "audienceType": "general",
+      "relations": [
+        {
+          "predicate": "PREVENTS",
+          "targetName": "Missed bookings",
+          "targetDescription": "Calls and messages that go unanswered outside opening hours or during busy periods"
+        },
+        {
+          "predicate": "DEPENDS_ON",
+          "targetName": "Fresha Calendar",
+          "targetId": "fresha-calendar"
+        }
+      ],
+      "hasChunks": [
+        {
+          "chunkId": "ai-concierge-1",
+          "text": "AI Concierge is an AI-powered phone receptionist built into Fresha. Automatically answer calls and messages, schedule appointments, and help clients in seconds. It picks up in under two seconds, handles multiple calls at once, and works 24/7 so you never miss a booking.",
+          "sourceUrl": "https://www.fresha.com/for-business/features/ai-concierge",
+          "pageTitle": "AI Concierge for Salons & Spas | Never Miss a Booking | Fresha",
+          "publisher": "Fresha",
+          "retrieved": "2026-11-16T09:24:06Z",
+          "relevanceScore": 0.95,
+          "contentType": "definition",
+          "audienceType": "general"
+        },
+        {
+          "chunkId": "ai-concierge-2",
+          "text": "Works 24/7, even outside opening hours or during busy periods. Always on, always booking.",
+          "sourceUrl": "https://www.fresha.com/for-business/features/ai-concierge",
+          "pageTitle": "AI Concierge for Salons & Spas | Never Miss a Booking | Fresha",
+          "publisher": "Fresha",
+          "retrieved": "2026-11-16T09:24:06Z",
+          "relevanceScore": 0.7,
+          "contentType": "evidence",
+          "audienceType": "general"
+        }
+      ]
+    },
+    {
+      "entityId": "fresha-connect",
+      "@type": "SoftwareProduct",
+      "name": "Fresha Connect",
+      "alternateName": [
+        "Client Connect",
+        "Team Connect"
+      ],
+      "canonicalLabel": "unified business messaging",
+      "description": "Fresha Connect is the unified communication layer built into Fresha for Business. Client Connect handles messaging with clients, with every conversation stored on the client's profile, and Team Connect is an optional per-team-member add-on for internal team chat.",
+      "sameAs": "https://en.wikipedia.org/wiki/Instant_messaging",
+      "maturityStatus": "established",
+      "audienceType": "general",
+      "relations": [],
+      "hasChunks": [
+        {
+          "chunkId": "fresha-connect-1",
+          "text": "Fresha Connect is the unified communication layer built into Fresha. Client messaging and team chat, all in the place your business already runs. Every conversation lives on the client's profile, so you always have the full context.",
+          "sourceUrl": "https://www.fresha.com/for-business/features/connect",
+          "pageTitle": "Fresha Connect | One Workspace for Every Client Conversation",
+          "publisher": "Fresha",
+          "retrieved": "2026-11-16T09:24:06Z",
+          "relevanceScore": 0.95,
+          "contentType": "definition",
+          "audienceType": "general"
+        },
+        {
+          "chunkId": "fresha-connect-2",
+          "text": "Client Connect is for talking to your clients. Team Connect is for talking to your team. Team Connect is an optional add-on, priced per team member, per month.",
+          "sourceUrl": "https://www.fresha.com/for-business/features/connect",
+          "pageTitle": "Fresha Connect | One Workspace for Every Client Conversation",
+          "publisher": "Fresha",
+          "retrieved": "2026-11-16T09:24:06Z",
+          "relevanceScore": 0.85,
+          "contentType": "definition",
+          "audienceType": "general"
+        }
+      ]
+    },
+    {
+      "entityId": "online-reputation",
+      "@type": "SoftwareProduct",
+      "name": "Online Reputation",
+      "alternateName": [
+        "Fresha Online Reputation",
+        "Fresha review management"
+      ],
+      "canonicalLabel": "review management",
+      "description": "Online Reputation is the review management feature included in every Fresha plan. It brings Google and Fresha reviews into a single inbox inside the Fresha account, helps businesses collect more reviews across both, and drafts AI-powered replies that the business edits before sending.",
+      "sameAs": "https://en.wikipedia.org/wiki/Reputation_management",
+      "maturityStatus": "established",
+      "audienceType": "general",
+      "relations": [],
+      "hasChunks": [
+        {
+          "chunkId": "online-reputation-1",
+          "text": "Online Reputation is included in every Fresha plan and brings all your Google and Fresha reviews into one place. Smart tools to collect more reviews across Google and Fresha, with AI-powered replies ready whenever you need them.",
+          "sourceUrl": "https://www.fresha.com/for-business/features/online-reputation",
+          "pageTitle": "Review Management for Salons & Spas | Fresha",
+          "publisher": "Fresha",
+          "retrieved": "2026-11-16T09:24:06Z",
+          "relevanceScore": 0.95,
+          "contentType": "definition",
+          "audienceType": "general"
+        },
+        {
+          "chunkId": "online-reputation-2",
+          "text": "Online Reputation currently supports Google and Fresha reviews. Both feed into a single inbox inside your Fresha account. Every AI-drafted reply is a starting point, not a final message.",
+          "sourceUrl": "https://www.fresha.com/for-business/features/online-reputation",
+          "pageTitle": "Review Management for Salons & Spas | Fresha",
+          "publisher": "Fresha",
+          "retrieved": "2026-11-16T09:24:06Z",
+          "relevanceScore": 0.85,
+          "contentType": "evidence",
+          "audienceType": "general"
+        }
+      ]
+    },
+    {
+      "entityId": "fresha-calendar",
+      "@type": "SoftwareProduct",
+      "name": "Fresha Calendar",
+      "alternateName": [
+        "Fresha scheduling",
+        "Fresha salon scheduling software",
+        "Fresha booking system"
+      ],
+      "canonicalLabel": "appointment scheduling calendar",
+      "description": "Fresha Calendar is the scheduling core of Fresha for Business, with unlimited bookings, clients and locations. It lets businesses manage appointments, block out breaks, training and holidays, add processing time to services, and take 24/7 online bookings from the Marketplace, direct booking links, Facebook and Instagram.",
+      "sameAs": "https://en.wikipedia.org/wiki/Appointment_scheduling_software",
+      "maturityStatus": "established",
+      "audienceType": "general",
+      "relations": [
+        {
+          "predicate": "RELATES_TO",
+          "targetName": "Fresha marketplace",
+          "targetId": "fresha-marketplace"
+        }
+      ],
+      "hasChunks": [
+        {
+          "chunkId": "fresha-calendar-1",
+          "text": "A smart, flexible calendar built for busy selfcare businesses. Fresha helps you stay fully booked, prevent scheduling clashes, and manage every appointment with total confidence. Spend less time managing your calendar and more time doing what you love.",
+          "sourceUrl": "https://www.fresha.com/for-business/features/scheduling",
+          "pageTitle": "Salon Scheduling Software | Online Booking System | Fresha",
+          "publisher": "Fresha",
+          "retrieved": "2026-11-16T09:24:06Z",
+          "relevanceScore": 0.95,
+          "contentType": "definition",
+          "audienceType": "general"
+        },
+        {
+          "chunkId": "fresha-calendar-2",
+          "text": "Add lunch breaks, training, holidays or blocked time in seconds, preventing clients from booking at the wrong time. Add extra time where it matters, so your schedule always reflects the reality of each service.",
+          "sourceUrl": "https://www.fresha.com/for-business/features/scheduling",
+          "pageTitle": "Salon Scheduling Software | Online Booking System | Fresha",
+          "publisher": "Fresha",
+          "retrieved": "2026-11-16T09:24:06Z",
+          "relevanceScore": 0.85,
+          "contentType": "procedure",
+          "audienceType": "general"
+        },
+        {
+          "chunkId": "fresha-calendar-3",
+          "text": "Powerful calendar with unlimited bookings, clients, locations, and much more.",
+          "sourceUrl": "https://www.fresha.com/for-business",
+          "pageTitle": "Fresha | Top Salon Software | Salon Management Software | Best Salon Booking Software | Spa Software | Salon Scheduling Software | Top 10 salon software | Top 10 barber software",
+          "publisher": "Fresha",
+          "retrieved": "2026-11-16T09:24:06Z",
+          "relevanceScore": 0.75,
+          "contentType": "definition",
+          "audienceType": "general"
+        }
+      ]
+    },
+    {
+      "entityId": "fresha-point-of-sale",
+      "@type": "SoftwareProduct",
+      "name": "Fresha Point of Sale",
+      "alternateName": [
+        "Fresha POS",
+        "Fresha salon POS system"
+      ],
+      "canonicalLabel": "point of sale system",
+      "description": "Fresha Point of Sale is the checkout system inside Fresha for Business, with integrated payments, inventory tracking and appointment management in one place so salons and spas can sell services and retail products at every checkout.",
+      "sameAs": "https://en.wikipedia.org/wiki/Point_of_sale",
+      "maturityStatus": "established",
+      "audienceType": "general",
+      "relations": [
+        {
+          "predicate": "DEPENDS_ON",
+          "targetName": "Fresha Payments",
+          "targetId": "fresha-payments"
+        }
+      ],
+      "hasChunks": [
+        {
+          "chunkId": "fresha-point-of-sale-1",
+          "text": "The point of sale system to run your entire business. Sell more in every checkout. All in one salon POS system with integrated payments, inventory tracking and appointment management. Designed for beauty and wellness businesses.",
+          "sourceUrl": "https://www.fresha.com/for-business/features/point-of-sale",
+          "pageTitle": "Salon POS System | Point of Sale Software | Fresha",
+          "publisher": "Fresha",
+          "retrieved": "2026-11-16T09:24:06Z",
+          "relevanceScore": 0.95,
+          "contentType": "definition",
+          "audienceType": "general"
+        }
+      ]
+    },
+    {
+      "entityId": "fresha-app",
+      "@type": "SoftwareProduct",
+      "name": "Fresha app",
+      "alternateName": [
+        "Fresha for customers",
+        "Fresha booking app"
+      ],
+      "canonicalLabel": "consumer booking app",
+      "description": "The Fresha app is the consumer mobile app for the Fresha Marketplace on iOS and Android. Clients use it to find salons, barbers, spas and wellness professionals nearby, book, amend or cancel appointments, pay in-app, and receive reminders.",
+      "sameAs": "https://apps.apple.com/us/app/fresha/id1297230801",
+      "maturityStatus": "established",
+      "audienceType": "general",
+      "relations": [
+        {
+          "predicate": "PRODUCED_BY",
+          "targetName": "Fresha",
+          "targetId": "fresha"
+        },
+        {
+          "predicate": "DESCRIBED_BY",
+          "targetName": "Fresha marketplace",
+          "targetId": "fresha-marketplace"
+        }
+      ],
+      "hasChunks": [
+        {
+          "chunkId": "fresha-app-1",
+          "text": "Instantly book salons and spas nearby. Get the app. Book local selfcare services.",
+          "sourceUrl": "https://www.fresha.com/",
+          "pageTitle": "Fresha - Instantly book salons and spas nearby",
+          "publisher": "Fresha",
+          "retrieved": "2026-11-16T09:24:06Z",
+          "relevanceScore": 0.7,
+          "contentType": "definition",
+          "audienceType": "general"
+        }
+      ]
+    },
+    {
+      "entityId": "fresha-for-business-app",
+      "@type": "SoftwareProduct",
+      "name": "Fresha for business app",
+      "alternateName": [
+        "Fresha Partner app",
+        "Fresha for professionals",
+        "Shedul app"
+      ],
+      "canonicalLabel": "business management app",
+      "description": "The Fresha for Business app is the partner mobile app for salons, spas and professionals on iOS and Android, previously published as Shedul. It runs the Fresha calendar, checkout, payments, client records and marketplace listing on the go, and pairs with the Fresha card terminal.",
+      "sameAs": "https://apps.apple.com/app/fresha-for-business/id1455346253",
+      "maturityStatus": "established",
+      "audienceType": "general",
+      "relations": [
+        {
+          "predicate": "PRODUCED_BY",
+          "targetName": "Fresha",
+          "targetId": "fresha"
+        },
+        {
+          "predicate": "DESCRIBED_BY",
+          "targetName": "Fresha for business",
+          "targetId": "fresha-for-business"
+        }
+      ],
+      "hasChunks": [
+        {
+          "chunkId": "fresha-for-business-app-1",
+          "text": "Fully integrated with Fresha Partner app for beauty & wellness businesses. Team members receive money instantly into their Fresha wallet.",
+          "sourceUrl": "https://www.fresha.com/for-business/features/payments",
+          "pageTitle": "Fresha | Best Card Terminals for Small Businesses | Fresha Payments",
+          "publisher": "Fresha",
+          "retrieved": "2026-11-16T09:24:06Z",
+          "relevanceScore": 0.7,
+          "contentType": "evidence",
+          "audienceType": "general"
+        }
+      ]
+    },
+    {
+      "entityId": "hair-salons",
+      "@type": "Concept",
+      "name": "Hair salons",
+      "alternateName": [
+        "Hairdressers",
+        "Hair salon near me"
+      ],
+      "description": "Hair salons on Fresha are bookable venues offering haircuts, colour, styling and treatments. Fresha lists hair salons by city and neighbourhood with reviews, prices and instant online booking.",
+      "sameAs": "https://en.wikipedia.org/wiki/Beauty_salon",
+      "maturityStatus": "established",
+      "audienceType": "general",
+      "relations": [
+        {
+          "predicate": "PART_OF",
+          "targetName": "Fresha marketplace",
+          "targetId": "fresha-marketplace"
+        }
+      ],
+      "hasChunks": [
+        {
+          "chunkId": "hair-salons-1",
+          "text": "Best Hair Salons near me in London, United Kingdom. Top Hair Professionals in London. Book online with the best Hair Salons near you in London. Read reviews and compare the top rated Hair Salons near you on Fresha.",
+          "sourceUrl": "https://www.fresha.com/lp/en/bt/hair-salons/in/gb-london",
+          "pageTitle": "Best Hair Salons near me in London, United Kingdom | Fresha",
+          "publisher": "Fresha",
+          "retrieved": "2026-11-16T09:24:06Z",
+          "relevanceScore": 0.6,
+          "contentType": "definition",
+          "audienceType": "general"
+        }
+      ]
+    },
+    {
+      "entityId": "massage",
+      "@type": "Concept",
+      "name": "Massage",
+      "alternateName": [
+        "Massage near me",
+        "Thai massage",
+        "Sports massage"
+      ],
+      "description": "Massage on Fresha covers bookable massage therapists, spas and clinics offering treatments such as deep tissue, Thai, sports and prenatal massage. Fresha lists massage venues by location with reviews, prices and instant online booking.",
+      "sameAs": "https://en.wikipedia.org/wiki/Massage",
+      "maturityStatus": "established",
+      "audienceType": "general",
+      "relations": [
+        {
+          "predicate": "PART_OF",
+          "targetName": "Fresha marketplace",
+          "targetId": "fresha-marketplace"
+        }
+      ],
+      "hasChunks": [
+        {
+          "chunkId": "massage-1",
+          "text": "Best Massages near me in London, United Kingdom. Top Massage Professionals in London. Book online with the best Massages near you in London. Read reviews and compare the top rated Massages near you on Fresha.",
+          "sourceUrl": "https://www.fresha.com/lp/en/bt/massage/in/gb-london",
+          "pageTitle": "Best Massages near me in London, United Kingdom | Fresha",
+          "publisher": "Fresha",
+          "retrieved": "2026-11-16T09:24:06Z",
+          "relevanceScore": 0.6,
+          "contentType": "definition",
+          "audienceType": "general"
+        }
+      ]
+    },
+    {
+      "entityId": "nail-salons",
+      "@type": "Concept",
+      "name": "Nail salons",
+      "alternateName": [
+        "Nails near me",
+        "Manicure",
+        "Pedicure"
+      ],
+      "description": "Nail salons on Fresha are bookable venues offering manicures, pedicures, gel, acrylic and nail art. Fresha lists nail salons by city and neighbourhood with reviews, prices and instant online booking.",
+      "sameAs": "https://en.wikipedia.org/wiki/Nail_salon",
+      "maturityStatus": "established",
+      "audienceType": "general",
+      "relations": [
+        {
+          "predicate": "PART_OF",
+          "targetName": "Fresha marketplace",
+          "targetId": "fresha-marketplace"
+        }
+      ],
+      "hasChunks": [
+        {
+          "chunkId": "nail-salons-1",
+          "text": "Best Nail Salons near me in London, United Kingdom. Book online with the best Nail Salons near you in London. Read reviews and compare the top rated Nail Salons near you on Fresha.",
+          "sourceUrl": "https://www.fresha.com/lp/en/bt/nail-salons/in/gb-london",
+          "pageTitle": "Best Nail Salons near me in London, United Kingdom | Fresha",
+          "publisher": "Fresha",
+          "retrieved": "2026-11-16T09:24:06Z",
+          "relevanceScore": 0.6,
+          "contentType": "definition",
+          "audienceType": "general"
+        }
+      ]
+    },
+    {
+      "entityId": "barbershops",
+      "@type": "Concept",
+      "name": "Barbershops",
+      "alternateName": [
+        "Barbers",
+        "Barber near me",
+        "Men's haircuts"
+      ],
+      "description": "Barbershops on Fresha are bookable venues offering men's haircuts, fades, beard trims and hot towel shaves. Fresha lists barbers by city and neighbourhood with reviews, prices and instant online booking.",
+      "sameAs": "https://en.wikipedia.org/wiki/Barber",
+      "maturityStatus": "established",
+      "audienceType": "general",
+      "relations": [
+        {
+          "predicate": "PART_OF",
+          "targetName": "Fresha marketplace",
+          "targetId": "fresha-marketplace"
+        }
+      ],
+      "hasChunks": [
+        {
+          "chunkId": "barbershops-1",
+          "text": "Best Barbers near me in London, United Kingdom. Book online with the best Barbers near you in London. Read reviews and compare the top rated Barbers near you on Fresha.",
+          "sourceUrl": "https://www.fresha.com/lp/en/bt/barbershops/in/gb-london",
+          "pageTitle": "Best Barbers near me in London, United Kingdom | Fresha",
+          "publisher": "Fresha",
+          "retrieved": "2026-11-16T09:24:06Z",
+          "relevanceScore": 0.6,
+          "contentType": "definition",
+          "audienceType": "general"
+        }
+      ]
+    }
+  ]
+}
