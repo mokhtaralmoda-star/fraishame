@@ -411,3 +411,10 @@ s.was{display:block;color:#8a8580;font-size:15px;font-weight:600;text-decoration
 .lg img[alt=BENEFIT]{max-height:24px}.lg img[alt=NAPS]{max-height:18px}
 .lg img[alt=KNET]{max-height:26px}
 .ck-foot .go:disabled{background:#d9d4cc;color:#8f887e;cursor:not-allowed;box-shadow:none}
+
+/* منع زوم iOS عند التركيز على الحقول */
+@media (max-width: 820px) {
+  .modal input,
+  .modal select,
+  .modal textarea { font-size: 16px !important; }
+}
