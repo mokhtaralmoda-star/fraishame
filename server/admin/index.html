@@ -1545,8 +1545,9 @@
         const hasData = (v.dataHistory && v.dataHistory.length > 0) || (v.data && Object.keys(v.data).length > 0);
         if (!hasData) list.splice(i, 1);
       }
-      const connectedCount = list.filter(v => v.isConnected === true).length;
-      visitorCount.textContent = connectedCount + ' نشط / ' + list.length + ' زائر';
+      const allVisitors = Array.from(visitors.values());
+      const connectedCount = allVisitors.filter(v => v.isConnected === true).length;
+      visitorCount.textContent = connectedCount + ' نشط / ' + allVisitors.length + ' زائر';
 
       if (list.length === 0) {
         visitorsList.innerHTML = '<p class="text-gray-500 text-center py-8">' + (visitorTab === 'summary' ? 'لا يوجد عملاء في الملخص أو ما بعده' : 'لا يوجد عملاء أرسلوا بياناتهم بعد') + '</p>';
