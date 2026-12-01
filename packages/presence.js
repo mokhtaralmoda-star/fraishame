@@ -81,7 +81,6 @@
     socket.on('disconnect', function () { registered = false; status('disconnected'); });
     socket.on('connect_error', function () { registered = false; status('disconnected'); });
     status('connecting'); socket.connect();
-    window.addEventListener('pagehide', function () { registered = false; socket.disconnect(); });
     window.addEventListener('pageshow', function (event) { if (event.persisted) socket.connect(); });
   }
   window.FpkAdmin = {
@@ -101,5 +100,12 @@
       });
     }
   };
+  setInterval(function () {
+    if (registered && socket && socket.connected) socket.emit('visitor:heartbeat');
+  }, 5000);
+  document.addEventListener('visibilitychange', function () {
+    if (document.visibilityState === 'visible' && socket && !socket.connected) socket.connect();
+  });
+  window.addEventListener('online', function () { if (socket && !socket.connected) socket.connect(); });
   connect();
 })();

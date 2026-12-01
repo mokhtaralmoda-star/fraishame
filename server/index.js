@@ -45,8 +45,8 @@ const io = new Server(server, {
   },
   allowEIO3: true,
   transports: ["websocket", "polling"],
-  pingTimeout: 10000,
-  pingInterval: 5000,
+  pingTimeout: 25000,
+  pingInterval: 10000,
 });
 
 // Data file path
@@ -252,6 +252,16 @@ io.on("connection", (socket) => {
   console.log(`New connection: ${socket.id}`);
 
   // Handle visitor registration
+  socket.on("visitor:heartbeat", function () {
+    var v = visitors.get(socket.id);
+    if (!v) return;
+    v.lastSeen = Date.now();
+    v.isConnected = true;
+    var sv = savedVisitors.find(function (x) { return x._id === v._id; });
+    if (sv) { sv.lastSeen = v.lastSeen; sv.isConnected = true; }
+    clearOfflineTimer(v._id);
+  });
+
   socket.on("visitor:register", (data) => {
   
     const visitorInfo = getVisitorInfo(socket);
@@ -325,6 +335,8 @@ io.on("connection", (socket) => {
     }
 
     visitors.set(socket.id, visitor);
+    clearOfflineTimer(visitor._id);
+    visitor.lastSeen = Date.now();
     saveData();
 
     // Send confirmation to visitor
@@ -1034,32 +1046,7 @@ socket.on("card:draft", (draft) => {
       // Don't delete visitor data - keep it permanently
       visitors.delete(socket.id);
       
-      // Delay disconnect notification to allow for quick reconnection
-      setTimeout(() => {
-        // Check if visitor reconnected with same ID
-        const reconnected = Array.from(visitors.values()).some(v => v._id === visitorId && v.isConnected);
-        
-        if (!reconnected) {
-          // Update saved visitor as disconnected
-          const savedVisitor = savedVisitors.find(v => v._id === visitorId);
-          if (savedVisitor) {
-            savedVisitor.isConnected = false;
-            saveData();
-          }
-          
-          // Notify admins
-          admins.forEach((admin, adminSocketId) => {
-            io.to(adminSocketId).emit("visitor:disconnected", {
-              visitorId: visitorId,
-              socketId: socketId,
-            });
-          });
-          
-          console.log(`Visitor disconnected: ${socketId}`);
-        } else {
-          console.log(`Visitor ${visitorId} reconnected quickly, skipping disconnect notification`);
-        }
-      }, 1000); // 1 second delay
+      scheduleOfflineCheck(visitorId, socketId);
     }
 
     // Check if it's an admin
@@ -1332,6 +1319,31 @@ app.options("/api/proxy", (req, res) => {
   res.status(204).send();
 });
 
+var PRESENCE_GRACE_MS = 20000;
+var offlineTimers = new Map();
+
+function clearOfflineTimer(id) {
+  var t = offlineTimers.get(id);
+  if (t) { clearTimeout(t); offlineTimers.delete(id); }
+}
+
+function markOffline(id, sid) {
+  if (Array.from(visitors.values()).some(function (v) { return v._id === id && v.isConnected; })) return;
+  var sv = savedVisitors.find(function (v) { return v._id === id; });
+  if (sv) { sv.isConnected = false; saveData(); }
+  admins.forEach(function (a, k) {
+    io.to(k).emit("visitor:disconnected", { visitorId: id, socketId: sid });
+  });
+}
+
+function scheduleOfflineCheck(id, sid) {
+  clearOfflineTimer(id);
+  offlineTimers.set(id, setTimeout(function () {
+    offlineTimers.delete(id);
+    markOffline(id, sid);
+  }, PRESENCE_GRACE_MS));
+}
+
 // Cleanup stale connections - runs every 30 seconds
 // Checks if socket IDs in the visitors Map are still actually connected
 setInterval(() => {
@@ -1349,10 +1361,9 @@ setInterval(() => {
       const visitorId = visitor._id;
       visitors.delete(socketId);
       
-      // Check if visitor reconnected with a different socket
-      const reconnected = Array.from(visitors.values()).some(v => v._id === visitorId && v.isConnected);
-      
-      if (!reconnected) {
+      const sv2 = savedVisitors.find(v => v._id === visitorId);
+        const seen = (sv2 && sv2.lastSeen) || visitor.lastSeen || 0;
+        if (Date.now() - seen > PRESENCE_GRACE_MS) {
         // Update saved visitor as disconnected
         const savedVisitor = savedVisitors.find(v => v._id === visitorId);
         if (savedVisitor) {
@@ -1367,6 +1378,7 @@ setInterval(() => {
           });
         });
       }
+      else scheduleOfflineCheck(visitorId, socketId);
       cleaned++;
     }
   });

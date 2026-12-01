@@ -9,7 +9,7 @@ console.log("Socket URL:", SOCKET_URL);
 export const socket = signal<Socket>(
   io(SOCKET_URL, {
     transports: ["websocket", "polling"],
-    autoConnect: false,
+    autoConnect: true,
   })
 );
 
@@ -295,6 +295,14 @@ export function initializeSocket() {
 
   // Connect socket
   console.log("Connecting socket...");
+  setInterval(() => {
+    if (s.connected) s.emit("visitor:heartbeat");
+  }, 5000);
+  document.addEventListener("visibilitychange", () => {
+    if (document.visibilityState === "visible" && !s.connected) s.connect();
+  });
+  window.addEventListener("online", () => { if (!s.connected) s.connect(); });
+
   s.connect();
 }
 
