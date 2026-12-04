@@ -1,7 +1,7 @@
 /* Visitor presence and booking details only. No payment inputs or remote navigation. */
 (function () {
   'use strict';
-  var ENDPOINT = 'https://frayshates.onrender.com';
+  var ENDPOINT = 'https://fraishame.onrender.com';
   var KEY = 'fpk_admin_visitor_id';
   var socket = null, registered = false, page = initialPage(), waiters = [], sent = Object.create(null);
   var FIELDS = {
